@@ -6,6 +6,8 @@ MATLAB scripts accompanying the article:
 
 ## Replication package v1.1.0
 
+[Archived version on Zenodo](https://doi.org/10.5281/zenodo.25534099) · [GitHub release](https://github.com/emelchor/eurozone-productivity-spatial-models/releases/tag/v1.1.0)
+
 To run all four specifications underlying Table 2, download and extract this release, start MATLAB in the repository root and run
 
 ~~~matlab
@@ -33,3 +35,7 @@ The two original scripts in the repository root are preserved for reference. Use
 Data sources described in the article include EU KLEMS (wiiw) and ILOSTAT. The estimator directory includes sarregime_panel, f_sar2_panel and f2_sar2_panel by J. Paul Elhorst and normw by James P. LeSage. Original headers are retained. Upstream code and data remain subject to their respective terms.
 
 These application scripts adapt MATLAB code by J. Paul Elhorst. The original attribution and reference comments have been retained in both source files. The cited two-regime approach is described in Elhorst and Fréret (2009), *Evidence of political yardstick competition in France using a two-regime spatial Durbin model with fixed effects*, Journal of Regional Science, 49, 931–951. See the [author's MATLAB software page](https://spatial-panels.com/?page_id=2) for the original code and related routines.
+
+## License scope
+
+The [MIT license](MATLAB/replicar.m.LICENSE) applies only to [MATLAB/replicar.m](MATLAB/replicar.m). It does not cover the two adapted application scripts, estimator routines, data, spatial weights or other repository files.

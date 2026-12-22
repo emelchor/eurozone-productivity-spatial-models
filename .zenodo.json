@@ -1,0 +1,31 @@
+{
+  "title": "Eurozone productivity and spatial spillovers in 22 European countries (2005–2018) — MATLAB replication package",
+  "description": "Replication files for Table 2 of Mihi-Ramírez, Melchor-Ferrer and García-Rodríguez (2022), https://doi.org/10.3390/su141811215. The package includes a panel of 22 European countries based on EU KLEMS and ILOSTAT, spatial weights, country and year identifiers, MATLAB code and CSV reference estimates. Three spatial autoregressive models cover 2009–2018 and a spatial Durbin model covers 2005–2018. Run replicar from the MATLAB directory using the stored workbook values. Tested with MATLAB R2024b against the archived estimation outputs. Third-party routines and data retain their respective terms.",
+  "creators": [
+    {
+      "name": "Melchor-Ferrer, Elías",
+      "affiliation": "Universidad de Granada"
+    }
+  ],
+  "keywords": [
+    "Spatial econometrics",
+    "Eurozone",
+    "Productivity",
+    "Economic growth",
+    "Spatial spillovers",
+    "Panel data",
+    "MATLAB",
+    "EU KLEMS",
+    "ILOSTAT"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/su141811215",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open"
+}
